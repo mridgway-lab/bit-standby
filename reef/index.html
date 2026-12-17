@@ -43,6 +43,9 @@ h1{font-size:clamp(38px,6vw,64px);margin:0 0 18px}
 .lead{margin:0 auto 10px;max-width:1180px;padding:0 22px}
 .lead img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:40% 50%}
 .cap{font-size:12px;color:var(--muted);margin:8px 0 0}
+.frame{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:4px}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcap{font-size:12.5px;color:var(--muted);margin:10px 0 0}
 h2{font-size:clamp(28px,3.6vw,38px);margin:52px 0 14px}
 h3{font-size:22px;margin:26px 0 8px}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:34px 0}
@@ -114,7 +117,7 @@ if(!op)return;gtag('event',op==='CSA'?'csa_booking_click':'operator_click',{oper
 
 <figure class="lead">
   <img src="/bit-standby/img/reef.jpg" alt="A snorkeler floating above a large branching elkhorn coral" width="2000" height="1331" fetchpriority="high">
-  <p class="cap">Elkhorn coral, the main builder of the barrier reef around Buck Island.</p>
+  <p class="cap">Elkhorn coral, the main builder of the barrier reef around Buck Island. Photo: NPS.</p>
 </figure>
 
 <div class="wrap">
@@ -129,13 +132,30 @@ if(!op)return;gtag('event',op==='CSA'?'csa_booking_click':'operator_click',{oper
   <p>The National Park Service calls Buck Island&rsquo;s elkhorn-coral barrier reef unique within U.S. waters. The reef curves around the island&rsquo;s north and east shores. Thick branching elkhorn colonies can build it up as much as 30 feet off the sea floor, and in places it rises like a wall.</p>
   <p>Between the reef and the island lies a wide, shallow lagoon that the Park Service says seldom gets deeper than 12 feet. With the reef taking the force of the waves, the water inside stays calmer, and brain corals there grow large enough to almost reach the surface. That sheltered lagoon is where the <a href="/bit-standby/snorkel-trail/">underwater snorkel trail</a> runs.</p>
 
+  <figure class="film" aria-label="Video: Buck Island Reef">
+    <div class="frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/v64KOxKVLVg?rel=0&amp;playsinline=1" title="Buck Island Reef, 360&deg; video (National Geographic)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <figcaption class="vcap">&ldquo;360&deg; Underwater National Park&rdquo; &copy; National Geographic, with photographer Brian Skerry. Swim through Buck Island&rsquo;s elkhorn coral and watch sea turtle hatchlings make their way to the sea. Drag, or tilt your phone, to look around. <a href="https://youtu.be/v64KOxKVLVg">Watch on YouTube</a></figcaption>
+  </figure>
+
   <h2>How a reef gets built</h2>
   <p>Corals are animals. Each colony is made of tiny polyps that take calcium carbonate from seawater and lay down stony skeletons, layer on layer. According to the Park Service, the reefs you see at Buck Island today formed within the past 7,000 years, and elkhorn coral did most of the building.</p>
   <p>Inside the polyps live microscopic algae called zooxanthellae. They give coral its color and make some of its food. That partnership only works in clear, low-nutrient tropical water in a narrow temperature range, about 70 to 85&deg;F, which is why reefs grow slowly and are easily harmed by pollution, sediment, overfishing, warming seas and boat damage. Our <a href="/bit-standby/wildlife/">wildlife guide</a> shows the corals and fish you are most likely to see.</p>
 
+  <figure>
+    <img src="/bit-standby/img/reef-fish.jpg" alt="A school of silver reef fish swimming over a branching elkhorn coral and sea fans" width="1680" height="945" loading="lazy">
+    <figcaption class="cap">Reef fish schooling over elkhorn coral.</figcaption>
+  </figure>
+
   <h2>What the reef has been through</h2>
   <p>When President John F. Kennedy created the monument in 1961, his proclamation described the waters around Buck Island as &ldquo;one of the finest marine gardens in the Caribbean Sea.&rdquo; Disease soon became the reef&rsquo;s biggest test. The Park Service reports that in the 1980s, white band disease reduced cover of elkhorn and staghorn coral at Buck Island by more than 90 percent, and that these corals rarely recovered. They now survive in small, scattered stands around the park. Hurricanes have added to the damage, and the Park Service closely monitors the reef as it regrows.</p>
   <p>In 2001 the monument was expanded from 704 to 19,015 acres of marine habitat, protecting far more reef around the island. You can read more about how the park came to be on our <a href="/bit-standby/history/">history page</a>.</p>
+
+  <figure>
+    <img src="/bit-standby/img/reef-garden-nps.jpg" alt="Sea rods, sea plumes and boulder corals growing on Buck Island's reef, with reef fish swimming past" width="1600" height="1200" loading="lazy">
+    <figcaption class="cap">Sea rods, sea plumes and boulder corals on Buck Island&rsquo;s reef. Photo: NPS.</figcaption>
+  </figure>
 
   <h2>Stony coral tissue loss disease</h2>
   <p>The newest threat is stony coral tissue loss disease, a fast-moving disease that the Park Service says affects more than 20 coral species in the Virgin Islands. It was first documented in Florida in 2014, reached St. Thomas in 2019, and was first reported at Buck Island&rsquo;s Underwater Trail in June 2021. Brain and pillar corals are among the hardest hit. Unlike bleached coral, which can recover, coral killed by this disease leaves bare white skeleton behind.</p>
@@ -143,6 +163,11 @@ if(!op)return;gtag('event',op==='CSA'?'csa_booking_click':'operator_click',{oper
   <h2>The people fighting for it</h2>
   <p>Park biologists and volunteer divers responded with an antibiotic paste spread along the edge of each lesion. In a 2022 Park Science article, the Park Service reported that its strike team had treated more than 800 corals at Buck Island and stopped lesion progression 85 percent of the time. The park has also tagged 40 corals around the Underwater Trail to follow how they respond to treatment.</p>
   <p>Restoration research is under way too. The U.S. Geological Survey, in a study funded by the Park Service, measured coral growth at Buck Island to help judge whether restoration is practical there and which coral strains may do best. As the USGS points out, a healthy reef also shields the island&rsquo;s sea turtle nesting beaches from storm damage.</p>
+
+  <figure>
+    <img src="/bit-standby/img/hawksbill.jpg" alt="A young hawksbill sea turtle swimming over brain coral and yellow coral" width="2000" height="1124" loading="lazy">
+    <figcaption class="cap">A young hawksbill turtle over brain coral. Healthy reefs feed and shelter Buck Island&rsquo;s turtles.</figcaption>
+  </figure>
 
   <h2>How you can help on your visit</h2>
   <ul class="tight">
