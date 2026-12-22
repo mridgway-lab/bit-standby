@@ -188,7 +188,20 @@ footer a{color:var(--ink2)}
   .care{grid-template-columns:1fr 1fr}
   .oplist li{grid-template-columns:1.1fr 1.4fr;align-items:baseline;gap:24px}
   footer .wrap{grid-template-columns:1fr auto;align-items:end}
+  .guide-cols{grid-template-columns:repeat(3,1fr);gap:44px}
 }
+/* guides */
+.guides{padding:88px 0 96px;background:var(--shell);border-top:1px solid var(--line)}
+.guides h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 14px}
+.guides .intro-p{max-width:44em;color:var(--ink2);margin:0 0 36px}
+.guide-cols{display:grid;gap:34px}
+.guide-cols h3{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sea);margin:0 0 8px}
+.guide-cols ul{list-style:none;margin:0;padding:0}
+.guide-cols li{border-top:1px solid var(--line)}
+.guide-cols a{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.guide-cols a:hover b,.guide-cols a:focus-visible b{color:var(--sea);text-decoration:underline;text-underline-offset:3px}
+.guide-cols b{display:block;font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:400;font-size:21px;line-height:1.25}
+.guide-cols span{display:block;font-size:14.5px;line-height:1.5;color:var(--muted);margin-top:3px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -217,7 +230,7 @@ if(!op)return;gtag('event',op==='CSA'?'csa_booking_click':'operator_click',{oper
       <li><a href="/bit-standby/snorkel-trail/">Snorkel trail</a></li>
       <li><a href="/bit-standby/west-beach/">West Beach</a></li>
       <li><a href="/bit-standby/wildlife/">Wildlife</a></li>
-      <li><a href="/bit-standby/best-time/">Best time</a></li>
+      <li><a href="/bit-standby/best-time/">Best time</a></li><li><a href="#guides">Guides</a></li>
       <li><a href="#getting-there">Getting there</a></li>
     </ul>
   </div>
@@ -360,6 +373,47 @@ if(!op)return;gtag('event',op==='CSA'?'csa_booking_click':'operator_click',{oper
         <li><b>Pack it out</b>Take all your trash with you.</li>
       </ul>
       <p style="margin-top:22px;font-size:14px"><a href="https://www.nps.gov/buis/planyourvisit/know-before-you-go.htm">Full rules from the National Park Service &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="guides" id="guides" aria-labelledby="guides-title">
+  <div class="wrap">
+    <p class="label">Buck Island guides</p>
+    <h2 id="guides-title">Explore Buck Island, guide by guide.</h2>
+    <p class="intro-p">Short guides to the reef, the beach, the trails, the wildlife and the practical details, so you know what to expect before your boat leaves.</p>
+    <div class="guide-cols">
+      <div>
+        <h3>Snorkeling and the reef</h3>
+        <ul>
+        <li><a href="/bit-standby/snorkel-trail/"><b>Underwater snorkel trail</b><span>How the marked trail works, how deep it gets and what you may see.</span></a></li>
+        <li><a href="/bit-standby/snorkel-tips/"><b>Snorkeling tips and gear</b><span>Masks, fins, flotation vests and reading the conditions.</span></a></li>
+        <li><a href="/bit-standby/reef/"><b>The barrier reef</b><span>Elkhorn coral, the threats it faces and how visitors can help.</span></a></li>
+        <li><a href="/bit-standby/sea-turtles/"><b>Sea turtles</b><span>Hawksbills and greens, nesting season and how to snorkel near them.</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Beaches, trails and nature</h3>
+        <ul>
+        <li><a href="/bit-standby/west-beach/"><b>West Beach (Turtle Beach)</b><span>Picnic areas, trails and what to bring ashore.</span></a></li>
+        <li><a href="/bit-standby/hiking-trail/"><b>Hiking trail and overlook</b><span>The climb across the island and the view from the top.</span></a></li>
+        <li><a href="/bit-standby/birds/"><b>Birds</b><span>Pelicans, least terns, the salt pond and the best seasons to look.</span></a></li>
+        <li><a href="/bit-standby/plants/"><b>Plants and dry forest</b><span>The forest&rsquo;s recovery, manchineel and the salt-pond mangroves.</span></a></li>
+        <li><a href="/bit-standby/lizards/"><b>Lizards</b><span>The endangered St. Croix ground lizard&rsquo;s comeback.</span></a></li>
+        <li><a href="/bit-standby/wildlife/"><b>Wildlife field guide</b><span>Coral, fish, turtles, birds and lizards in one guide.</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Planning your visit</h3>
+        <ul>
+        <li><a href="/bit-standby/best-time/"><b>Best time to visit</b><span>Seasons, trade winds, sea conditions and the marine forecast.</span></a></li>
+        <li><a href="/bit-standby/families/"><b>Kids and first-timers</b><span>Why the lagoon suits families, beginners and non-swimmers.</span></a></li>
+        <li><a href="/bit-standby/rules/"><b>Park rules</b><span>Sunscreen, pets, drones, anchoring and what to leave behind.</span></a></li>
+        <li><a href="/bit-standby/getting-there/"><b>How to get to Buck Island</b><span>Boats, departure points and what to check before you book.</span></a></li>
+        <li><a href="/bit-standby/cruise-day/"><b>Buck Island on a cruise day</b><span>Fitting the trip into a ship day from Frederiksted.</span></a></li>
+        <li><a href="/bit-standby/history/"><b>History</b><span>From Amerindian fishing camp and Danish signal station to national monument.</span></a></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
