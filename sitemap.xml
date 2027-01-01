@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://buckislandtours.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://buckislandtours.com/snorkel-trail/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://buckislandtours.com/west-beach/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://buckislandtours.com/wildlife/</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://buckislandtours.com/history/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://buckislandtours.com/cruise-day/</loc>
@@ -42,11 +42,11 @@
   </url>
   <url>
     <loc>https://buckislandtours.com/hiking-trail/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://buckislandtours.com/reef/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://buckislandtours.com/sea-turtles/</loc>
@@ -75,5 +75,9 @@
   <url>
     <loc>https://buckislandtours.com/usvi-snorkeling/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://buckislandtours.com/geology/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
